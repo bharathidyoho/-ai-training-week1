@@ -1,1 +1,1 @@
-This Repo is added to learning and practice example coding
+This Repo is added to learning and practices example coding
